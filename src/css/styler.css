@@ -90,7 +90,7 @@ body{
 }
 .topo__nome{
     margin-top: 20px;
-    font-size: 20px;
+    font-size: 30px;
     color: #fff;
 
 }
@@ -152,7 +152,9 @@ body{
 }
 @media (max-width:450px) {
     .topo__profisao{
-        padding: 0 10px;
+       padding: 0 10px;
+        font-size: 18px;
+        margin: 10px 0;
     }
     .insta >p {
         font-size: 13px;
