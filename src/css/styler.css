@@ -1,0 +1,161 @@
+/* :root{
+    --cor-de-fundo:#222;
+    --cor-de-fundo-link:#181818;
+    --cor-do-texto-link:#ffffff;
+    --filtro-interruptor: grayscale(1) opacity(0.25);
+}
+.tema-claro{
+    --cor-de-fundo:#5b49e8;
+    --cor-de-fundo-link:#ffffff;
+    --cor-do-texto-link:#5b49e8;
+    --filtro-interruptor: grayscale(0) opacity(1);
+} */
+:root {
+  --cor-de-fundo: #222;
+  --cor-de-fundo-link: #ffffff; /* fundo branco */
+  --cor-do-texto-link: #000000; /* texto preto */
+  --filtro-interruptor: grayscale(1) opacity(0.25);
+}
+
+/* Tema claro com mistura de cores */
+.tema-claro {
+  --cor-de-fundo: linear-gradient(153deg,rgba(0, 54, 98, 1) 19%, rgba(189, 10, 18, 0.84) 61%, rgba(207, 78, 84, 1) 84%);
+  --cor-de-fundo-link: #FFFEFF; /* tom claro para contraste */
+  --cor-do-texto-link: #003662; /* azul escuro elegante */
+  --filtro-interruptor: grayscale(0) opacity(1);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    touch-action: manipulation; 
+    box-sizing: border-box;
+    
+}
+.secao-principal{
+         max-width: 500px;
+        margin: 0px auto;
+        height: 100vh;
+        padding: 20px 0;
+        border-radius: 20px;
+}
+body{
+    background: var(--cor-de-fundo);
+    -webkit-font-smoothing: antialiased;
+    /* font-family: 'Barlow', sans-serif;  */
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* overflow: hidden; */
+    transition: 0.3s;
+}
+
+.topo{
+   
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.top_interruptor{
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    border-radius: 100%;
+    border: none;
+    background: #fff;
+    height: 50px;
+    width: 50px;
+    filter: var(--filtro-interruptor);
+    cursor: pointer;
+}
+.top-lampada{
+    width: 50px;
+}
+
+
+
+.topo__foto_perfil{
+    width:90px;
+    display: block;
+    border: 4px solid #baafaf;
+    border-radius: 50%;
+}
+
+@keyframes girarBorda {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.topo__nome{
+    margin-top: 20px;
+    font-size: 20px;
+    color: #fff;
+
+}
+.topo__profisao{
+    margin-top: 4px;
+    color: #fff;
+    text-align: center;
+}
+
+.insta > p{
+    color: rgba(88, 85, 85, 0.427);
+}
+.Links{
+   
+    margin: 30px  6px;
+    position: relative;
+}
+.links__link{
+    display: flex;
+    background: var(--cor-de-fundo-link);
+    margin-bottom: 15px;
+    height: 52px;
+    color: var( --cor-do-texto-link);
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    border-radius: 30px;
+    box-shadow: 0 3px #000 ;
+    transition: 0.3s;
+}
+.links__icons{
+    position: absolute;
+    left: 19px;
+    font-size: 22px;
+    
+}
+
+.links__link:hover{
+    filter: brightness(0.75);
+}
+
+
+.rodape{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    margin-top: 15px;
+}
+.rodape__convite{
+    font-weight: bold;
+    margin-top: 4px;
+}
+.rodape__icon{
+    margin-top:10px;
+    font-size: 30px;
+}
+@media (max-width:450px) {
+    .topo__profisao{
+        padding: 0 10px;
+    }
+    .insta >p {
+        font-size: 13px;
+        color: #000000;
+    }
+}
